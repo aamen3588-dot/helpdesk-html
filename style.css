@@ -1,0 +1,90 @@
+/* ==========================================
+   COMPONENTES DEL SISTEMA HELP DESK
+   ========================================== */
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+/* Botón de envío de soporte */
+.btn-enviar {
+    background-color: var(--color-principal);
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+input,
+select,
+textarea {
+    width: 320px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: Verdana, sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--color-principal);
+}
+
+/* Tarjetas de Tickets e Historial */
+.card {
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* Estados de los Incidentes (Alertas) */
+.ticket-abierto,
+.ticket-pendiente,
+.ticket-resuelto {
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    margin-right: 10px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.ticket-abierto {
+    background-color: var(--color-peligro); /* Rojo para atención inmediata */
+}
+
+.ticket-pendiente {
+    background-color: #f59e0b; /* Naranja/Amarillo para en proceso */
+}
+
+.ticket-resuelto {
+    background-color: #16a34a; /* Verde para solucionado */
+}
+
+/* Adaptabilidad para dispositivos móviles */
+@media(max-width: 768px){
+    button,
+    input,
+    select,
+    textarea,
+    .card {
+        width: 100%;
+    }
+    body {
+        padding: 15px;
+    }
+}
